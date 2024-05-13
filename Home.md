@@ -1,7 +1,7 @@
 INTRODUCCION A LAS PRUEBAS DE DESARROLLO DE SOFTWARE
 
-[1-Test_Grupos.md](Clases de test)
+[Clases de test](1-Test_Grupos.md)
 
-[2-Test_Tipos.md](Tipos de test)
+[Tipos de test](2-Test_Tipos.md)
 
-[3-Test_Metodologias](Metodologías de test)
+[Metodologías de test](3-Test_Metodologias)
